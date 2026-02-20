@@ -1,0 +1,8 @@
+grpcio==1.62.0
+grpcio-tools==1.62.0
+pymongo==4.6.3
+redis==5.0.3
+bcrypt==4.1.2
+PyJWT==2.8.0
+pytest==8.1.1
+pytest-mock==3.14.0

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+app/infrastructure/grpc/auth_pb2.py
+app/infrastructure/grpc/auth_pb2_grpc.py
